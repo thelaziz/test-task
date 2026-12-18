@@ -9,7 +9,7 @@ Uploaded images are converted to WebP in a queue job (lossy for JPEG, lossless f
 Requires PHP 8.3+ with `gd`, `exif` and `fileinfo`, and Composer.
 
 ```bash
-git clone https://github.com/thelaziz/task.git && cd task
+git clone https://github.com/thelaziz/test-task.git && cd test-task
 composer install
 cp .env.example .env
 php artisan key:generate
